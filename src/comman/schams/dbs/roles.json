@@ -1,0 +1,42 @@
+[
+    {
+        "role": "SUPER_ADMIN",
+        "permissions": [],
+        "roleStatus": "ACTIVE"
+    },
+    {
+        "role": "PLATFORM_AUDITOR",
+        "permissions": [],
+        "roleStatus": "ACTIVE"
+    },
+    {
+        "role": "GRAMA_NILADHARI",
+        "permissions": [],
+        "roleStatus": "ACTIVE"
+    },
+    {
+        "role": "DEVELOPMENT_OFFICER",
+        "permissions": [],
+        "roleStatus": "ACTIVE"
+    },
+    {
+        "role": "STAFF",
+        "permissions": [],
+        "roleStatus": "ACTIVE"
+    },
+    {
+        "role": "DATA_ENTRY_OFFICER",
+        "permissions": [],
+        "roleStatus": "ACTIVE"
+    },
+    {
+        "role": "SOCIETY_MANAGER",
+        "permissions": [],
+        "roleStatus": "ACTIVE"
+    },
+    {
+        "role": "VIEWER",
+        "permissions": [],
+        "roleStatus": "ACTIVE"
+    }
+]
