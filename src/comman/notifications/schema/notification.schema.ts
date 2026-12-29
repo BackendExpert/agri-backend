@@ -7,8 +7,8 @@ export enum NotificationType {
     SYSTEM = 'SYSTEM',
     ACCOUNT = 'ACCOUNT',
     PAYMENT = 'PAYMENT',
-    PRODUCT = 'PRODUCT'
-
+    PRODUCT = 'PRODUCT',
+    PERMISSION = "PERMISSION",
 
 }
 

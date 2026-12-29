@@ -142,8 +142,8 @@ export class AuthService {
             throw new ConflictException("The User Already Have account")
         }
 
-        // const role = await this.roleModel.findOne({ role: "VIEWER", roleStatus: RoleStatus.ACTIVE })
-        const role = await this.roleModel.findOne({ role: "VIEWER", roleStatus: RoleStatus.ACTIVE }).exec()
+        // const role = await this.roleModel.findOne({ role: "STAFF", roleStatus: RoleStatus.ACTIVE })
+        const role = await this.roleModel.findOne({ role: "STAFF", roleStatus: RoleStatus.ACTIVE }).exec()
 
         if (!role) {
             throw new NotFoundException("Role Cannot be found or role Not in Active status, Contect Admin")
