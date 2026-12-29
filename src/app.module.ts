@@ -8,6 +8,7 @@ import { ScheduleModule } from '@nestjs/schedule';
 import { AuthModule } from './auth/auth.module';
 import { NotificationModule } from './comman/notifications/notification.module';
 import { AdminModule } from './admin/admin.module';
+import { ProductModule } from './products/product.module';
 
 
 @Module({
@@ -21,6 +22,7 @@ import { AdminModule } from './admin/admin.module';
     AuthModule,
     NotificationModule,
     AdminModule,
+    ProductModule,
   ],
   controllers: [AppController],
   providers: [AppService],
