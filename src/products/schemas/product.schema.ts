@@ -43,12 +43,6 @@ export class Product {
     @Prop({ min: 0, default: 0 })
     stockQuantity!: number;
 
-    @Prop({ min: 0, default: 0 })
-    minimumStockLevel!: number;
-
-    @Prop({ min: 0, default: 0 })
-    reorderLevel!: number;
-
     @Prop({ trim: true })
     unit?: string;
 
