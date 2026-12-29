@@ -5,37 +5,17 @@
         "roleStatus": "ACTIVE"
     },
     {
-        "role": "PLATFORM_AUDITOR",
+        "role": "ADMIN",
         "permissions": [],
         "roleStatus": "ACTIVE"
     },
     {
-        "role": "GRAMA_NILADHARI",
+        "role": "CASHIER",
         "permissions": [],
         "roleStatus": "ACTIVE"
     },
     {
-        "role": "DEVELOPMENT_OFFICER",
-        "permissions": [],
-        "roleStatus": "ACTIVE"
-    },
-    {
-        "role": "STAFF",
-        "permissions": [],
-        "roleStatus": "ACTIVE"
-    },
-    {
-        "role": "DATA_ENTRY_OFFICER",
-        "permissions": [],
-        "roleStatus": "ACTIVE"
-    },
-    {
-        "role": "SOCIETY_MANAGER",
-        "permissions": [],
-        "roleStatus": "ACTIVE"
-    },
-    {
-        "role": "VIEWER",
+        "role": "STOCK_MANAGER",
         "permissions": [],
         "roleStatus": "ACTIVE"
     }
