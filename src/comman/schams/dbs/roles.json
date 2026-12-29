@@ -5,18 +5,13 @@
         "roleStatus": "ACTIVE"
     },
     {
-        "role": "ADMIN",
+        "role": "STAFF",
         "permissions": [],
         "roleStatus": "ACTIVE"
     },
     {
-        "role": "CASHIER",
+        "role": "USER",
         "permissions": [],
-        "roleStatus": "ACTIVE"
-    },
-    {
-        "role": "STOCK_MANAGER",
-        "permissions": [],
-        "roleStatus": "ACTIVE"
+        "roleStatus": "LOCKED"
     }
 ]
