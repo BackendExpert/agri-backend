@@ -8,6 +8,9 @@ export enum AuditlogTypes {
     NOTIFICATION = 'NOTIFICATION',
     PERMISSION = "PERMISSION",
     PRODUCT = "PRODUCT",
+    ORDER = "ORDER",
+    BILLING = "BILLING",
+    PAYMENT = "PAYMENT",
 }
 
 export enum SubAuditlogTypes {
@@ -33,7 +36,14 @@ export enum SubAuditlogTypes {
     UPDATE_CATEGORY = "UPDATE_CATEGORY",
     CREATE_PRODUCT = "CREATE_PRODUCT",
     UPDATE_PRODUCT = "UPDATE_PRODUCT",
-    
+
+    CREATE_ORDER = "CREATE_ORDER",
+    CANCEL_ORDER = "CANCEL_ORDER",
+
+    CREATE_BILLING = "CREATE_BILLING",   
+    UPDATE_BILLING = "UPDATE_BILLING", 
+
+    CREATE_PAYMENT = "CREATE_PAYMENT",
 }
 
 @Schema({ timestamps: true, collection: 'auditlog' })

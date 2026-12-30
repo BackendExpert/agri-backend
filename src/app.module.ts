@@ -9,6 +9,7 @@ import { AuthModule } from './auth/auth.module';
 import { NotificationModule } from './comman/notifications/notification.module';
 import { AdminModule } from './admin/admin.module';
 import { ProductModule } from './products/product.module';
+import { OrderModule } from './order/order.module';
 
 
 @Module({
@@ -23,6 +24,7 @@ import { ProductModule } from './products/product.module';
     NotificationModule,
     AdminModule,
     ProductModule,
+    OrderModule,
   ],
   controllers: [AppController],
   providers: [AppService],
